@@ -1,3 +1,1 @@
-## Contents
-
-* [[DB について]]
+VB-Analyzer の開発に関するメモ
